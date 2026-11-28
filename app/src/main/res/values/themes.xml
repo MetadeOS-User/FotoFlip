@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema da janela (visível só durante a abertura). A interface usa Material 3 no Compose. -->
+    <style name="Theme.FotoFlip" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="android:windowSplashScreenBackground">@color/background_dark</item>
+    </style>
+</resources>
